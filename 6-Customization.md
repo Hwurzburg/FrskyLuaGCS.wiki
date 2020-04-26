@@ -29,8 +29,8 @@ At this point everything is ready  for use.
 
 ### Additional Information
 - do not add more than 12 parameters to a Taranis/QX7 custom page due to memory limitations of those radios
-- if you add parameters that are not active, ie Quadplane, RSSI, OSD,etc. params when not enabled in the vehicle it causes no problem, they will joust not be populated with a value. However, the script will periodically re-attempt to download and display them as long as it is running.
+- if you add parameters that are not active, ie Quadplane, RSSI, OSD,etc. params when not enabled in the vehicle it causes no problem, they will just not be populated with a value. However, the script will periodically re-attempt to download and display them as long as it is running.
 - you may remove a default page from the SCRIPTS/TOOLS/yaapu directory if you do not want it 
-- After you create a new model, if you run the _**luagcs_compiler.lua**_ script in the SCRIPTS/TOOLS directory, it will create empty files, appropriately named for that model. You can either load the empty .lua file into the [LuaGSCGUI.exe](https://github.com/yaapu/FrskyLuaGCS/tree/master/TOOLS) and add params, or rename a file you created with it to the correct model naming convention and replace it.
+- After you create a new model, if you run the _**luagcs_compiler.lua**_ script in the /SCRIPTS directory, it will create empty files, appropriately named for that model. You can either load the empty .lua file into the [LuaGSCGUI.exe](https://github.com/yaapu/FrskyLuaGCS/tree/master/TOOLS) and add params, or rename a file you created with it to the correct model naming convention and replace it.
 - Empty page files are not displayed
 - If you load an existing .lua param file into the GUI tool for editing, any parameter not available for that type vehicle will not be entered and will be lost if the file is re-saved.
