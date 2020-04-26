@@ -5,7 +5,7 @@ In addition to adding/customizing Model specific parameter page files, it is pos
 Be sure to run the _**luagcs_compiler.lua**_ script in the SCRIPTS/TOOLS directory after making changes.
 
 ## File/Directory Structure
-|    |	applied to all frametypes |	applied to all models |	Horus path |	Taranis path |
+|    |	applied to all frames |	applied to all models |	Horus path |	Taranis path |
 --- | ---| ---| ---| ---|
 ***Global files:***<br>default_params.lua</br><br>default_commands.lua</br> | yes | yes | /SCRIPTS/TOOLS/yaapu	| /SCRIPTS/TOOLS/yaapu |
 ***Frame specific tuning files:*** <br>plane_tune.lua</br><br>copter_tune.lua, etc</br> | no | yes | /SCRIPTS/TOOLS/yaapu | /SCRIPTS/TOOLS/yaapu
