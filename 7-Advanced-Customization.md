@@ -9,7 +9,7 @@ Be sure to run the _**luagcs_compiler.lua**_ script in the SCRIPTS/TOOLS directo
 --- | ---| ---| ---| ---|
 ***Global files:*** default_params.lua/default_commands.lua | yes | yes | /SCRIPTS/TOOLS/yaapu	| /SCRIPTS/TOOLS/yaapu |
 ***Frame specific tuning files:*** plane_tune.lua, copter_tune.lua, etc | no | yes | /SCRIPTS/TOOLS/yaapu | /SCRIPTS/TOOLS/yaapu
-***Frame specific param/command files:*** plane_tune.lua, copter_tune.lua, etc | no | yes | /SCRIPTS/YAAPU/CFG | /MODELS/yaapu
-***Model specific param/command files:*** plane_params_x.lua, plane_commands_x.lua, copter_params_x.lua, etc | yes | no | /SCRIPTS/YAAPU/CFG | /MODELS/yaapu
+***Frame specific param/command files:*** plane_params_1.lua, copter_params_1.lua, etc | no | yes | /SCRIPTS/YAAPU/CFG | /MODELS/yaapu
+***Model specific param/command files:*** modelname_params_x.lua, modelname_commands_x.lua | yes | no | /SCRIPTS/YAAPU/CFG | /MODELS/yaapu
 ***Yaapu GCS.lua*** |  |  | 		/SCRIPTS/TOOLS | /SCRIPTS/TOOLS
 ***luagcs_compiler.lua***	 |  |  | 		/SCRIPTS | /SCRIPTS
