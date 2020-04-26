@@ -43,10 +43,6 @@ Official Blog Thread on ardupilot.org
 
 https://discuss.ardupilot.org/t/frsky-bidirectional-telemetry-implementation/46513
 
-Official thread on rcgroups.com
-
-https://www.rcgroups.com/forums/showthread.php?
-
 Open an issue on github
 
 https://github.com/yaapu/FrskyLuaGCS/issues
