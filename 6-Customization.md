@@ -2,7 +2,10 @@
 
 When the Yaapu FrskyGCS script begins it first identifies the vehicle type. It then loads several pre-created default pages for that vehicle type stored in the **SCRIPTS/TOOLS/yaapu** subdirectory. In addition, it will look for pages in the **MODELS/yaapu** subdirectory for Taranis type transmitters, or the **SCRIPTS/YAAPU/CFG** directory for Horus types,  with file names in these formats:
 
-_this model's name_params_x.lua_  and _this model's name_commands_x.lua_
+- &lt;vehicle frametype&gt;_params_x.lua _(copter_params_1.lua, plane_params_1.lua, etc)_
+- &lt;vehicle frametype&gt;_commands_x.lua _(copter_commands_1.lua, plane_commands_1.lua, etc)_
+- &lt;this model's name&gt;_params_x.lua_ _(mymodel_params_1, etc)_
+- &lt;this model's name&gt;_commands_x.lua _(mymodel_commands_1, etc)_
 
 and display them in addition to the default pages, allowing customization.
 
@@ -10,7 +13,9 @@ and display them in addition to the default pages, allowing customization.
 
 A Windows utility is provided: [LuaGSCGUI.exe](https://github.com/yaapu/FrskyLuaGCS/tree/master/TOOLS) which allows the creation and saving  of custom parameter pages. You can also load and edit an existing .lua parameter file.
 
-The group of parameters desired is selected and then saved in a .lua file. This file should be renamed to match the model format as shown above. Multiple files can be created. Add the renamed file(s) to the MODELS/yaapu directory.
+The group of parameters desired is selected and then saved in a .lua file. This file should be renamed to match one of the naming conventions shown above.
+
+Multiple files can be created. Add the renamed file(s) to the MODELS/yaapu directory on Taranis radios or to the /SCRIPTS/YAAPY/CFG directory on Horus radios.
 
 Tutorial video:
 
@@ -18,7 +23,7 @@ Tutorial video:
 " target="_blank"><img src="http://img.youtube.com/vi/khbwCcxTbe0/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
-Next these files must be compiled. Execute the _**luagcs_compiler.lua**_ script in the SCRIPTS/TOOLS directory.
+Next these files must be compiled. Execute the _**luagcs_compiler.lua**_ script in the /SCRIPTS directory.
 
 At this point everything is ready  for use.
 
