@@ -41,13 +41,15 @@ This is an independent script which allows viewing and changing ArduPilot parame
 
 Official Blog Thread on ardupilot.org
 
-https://discuss.ardupilot.org/t/
+https://discuss.ardupilot.org/t/frsky-bidirectional-telemetry-implementation/46513
 
 Official thread on rcgroups.com
 
 https://www.rcgroups.com/forums/showthread.php?
 
-https://github.com/Hwurzburg/FrskyLuaGCS/issues
+Open an issue on github
+
+https://github.com/yaapu/FrskyLuaGCS/issues
 
 ## Credits
  
