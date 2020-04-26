@@ -50,4 +50,6 @@ https://www.rcgroups.com/forums/showthread.php?
 https://github.com/Hwurzburg/FrskyLuaGCS/issues
 
 ## Credits
-
+ 
+Thanks go to 
+ - [Henry Wurzburg](https://https://github.com/Hwurzburg) for testing and documentation
