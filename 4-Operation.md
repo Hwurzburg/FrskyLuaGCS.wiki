@@ -17,6 +17,8 @@ In later versions of OpenTX, a long press on the menu/=  or SYS button will inst
 
 ![](https://github.com/Hwurzburg/FrskyLuaGCS/wiki/IMAGES/op6.png)
 
+You can also copy or move Yaapu GCS.lua from the TOOLs subdirectory to the root of the SD card for immediate access once the SD contents are displayed.
+
 ## Display Pages
 
 Once started, the program will display "detecting vehicle" to determine vehicle type, and begin downloading parameters. Several default pages of parameters are provided for each vehicle type. These can be paged through using the PAGE button. Additional pages can be added, see the [Customization](https://github.com/Hwurzburg/FrskyLuaGCS/wiki/6-Customization) section of the wiki.
