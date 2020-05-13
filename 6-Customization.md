@@ -19,8 +19,8 @@ Multiple files can be created. Add the renamed file(s) to the MODELS/yaapu direc
 
 Tutorial video:
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=khbwCcxTbe0
-" target="_blank"><img src="http://img.youtube.com/vi/khbwCcxTbe0/0.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=6-D84nPUSJk
+" target="_blank"><img src="http://img.youtube.com/vi/6-D84nPUSJk/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 Next these files must be compiled. Execute the _**luagcs_compiler.lua**_ script in the /SCRIPTS directory.
